@@ -1,0 +1,21 @@
+name: graphify-browser
+version: 1.0.0
+description: "Read-only Graphify browser for the Hermes dashboard: discover graphify-out/ knowledge graphs, inspect the graph report, explore an interactive community-coloured graph, and query, explain and trace paths between nodes. Self-contained, no external assets."
+author: galiehneh
+license: MIT
+homepage: https://github.com/galiehneh/hermes-graphify
+repository: https://github.com/galiehneh/hermes-graphify
+tags:
+  - graphify
+  - knowledge-graph
+  - code-intelligence
+  - dashboard
+  - read-only
+provides_tools: []
+dependencies: []
+requires_env: []
+dashboard:
+  label: "Graphify"
+  icon: Share2
+  path: /graphify
+  position: after:llm-wiki

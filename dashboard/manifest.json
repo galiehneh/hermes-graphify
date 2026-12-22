@@ -1,0 +1,19 @@
+{
+  "name": "graphify-browser",
+  "label": "Graphify",
+  "description": "Read-only browser for Graphify knowledge graphs: report, interactive community graph, query, explain and shortest path",
+  "icon": "Share2",
+  "version": "1.0.0",
+  "author": "galiehneh",
+  "license": "MIT",
+  "repository": "https://github.com/galiehneh/hermes-graphify",
+  "tab": {
+    "path": "/graphify",
+    "position": "after:llm-wiki"
+  },
+  "entry": "plugin.js?v=1.0.0",
+  "css": null,
+  "api": "api.py",
+  "has_api": true,
+  "source": "user"
+}
